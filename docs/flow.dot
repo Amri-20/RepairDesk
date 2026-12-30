@@ -1,0 +1,19 @@
+digraph RepairDesk {
+  graph [rankdir=LR, bgcolor="#ffffff", pad=0.25, nodesep=0.33, ranksep=0.43];
+  node [shape=box,style="rounded,filled",fillcolor="#eff6f5",color="#42736d",fontname="DejaVu Sans",fontsize=10];
+  edge [fontname="DejaVu Sans",fontsize=9,color="#42625e"];
+  start [label="Mock call\nkey + transcript"];
+  calling [label="Calling agent\nmenu • opt-out • replay"];
+  detail [label="Detail agent\nLangChain → validated JSON"];
+  faq [label="FAQ + prices\nretrieve, cite or abstain",style="rounded,dashed",color="#536a88"];
+  decide [label="Decision agent\nlocked SQL transaction"];
+  handoff [label="Human review queue\nreason + held reservation",fillcolor="#fff0d7"];
+  dispatch [label="Dispatchable schedule\nconfirmed moves + waitlist"];
+  audit [label="SQL outbox → MongoDB\ntranscript + decision",fillcolor="#e8edfc"];
+  end [label="Stored result\nno repeat booking",shape=oval];
+  start -> calling; calling -> end [label="replay"];
+  calling -> detail [label="1 or 3"]; calling -> decide [label="cancel / safety / other"];
+  detail -> faq [style=dashed,label="question"]; faq -> detail [style=dashed,label="evidence"];
+  detail -> decide; decide -> handoff [label="unclear / unsafe"]; decide -> dispatch [label="authorized only"];
+  decide -> audit [label="all outcomes"]; handoff -> end; dispatch -> end;
+}

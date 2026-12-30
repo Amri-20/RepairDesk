@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:08,949
+Tomorrow starts with ten reserved repair visits. This system separates confirmed appointments from cases that need a person.
+
+2
+00:00:09,000 --> 00:00:17,949
+The standard source package contains the agents, persistence layer, and knowledge resource. Tests exercise the same entry point as the demo.
+
+3
+00:00:18,000 --> 00:00:26,949
+The environment template is safe to share. Real credentials stay local. The offline profile requires no paid language model.
+
+4
+00:00:27,000 --> 00:00:35,950
+Install the project and its development dependencies. Run the demonstration in a fresh output directory, then inspect the dispatch schedule.
+
+5
+00:00:36,000 --> 00:00:44,950
+The calling node records the keypad. Confirmation or rescheduling requests details. A decision node alone can authorize a booking change.
+
+6
+00:00:45,000 --> 00:00:53,950
+An invalid key or silence never confirms a visit. A later refusal overrides the keypad. A vague time does not create a slot.
+
+7
+00:00:54,000 --> 00:01:02,950
+An occupied slot stays protected. A safety concern and an unsupported price question go to staff. An opt-out suppresses future contact.
+
+8
+00:01:03,000 --> 00:01:11,950
+Here the customer reports a fridge problem, gives a nearby landmark, and chooses eleven. The recorded fields keep the original Hindi text.
+
+9
+00:01:12,000 --> 00:01:20,950
+A typed response still needs validation. The live path uses LangChain structured output; this reproducible capture uses the offline adapter.
+
+10
+00:01:21,000 --> 00:01:29,950
+The inspection question retrieves a specific approved price entry. It cannot establish the repair total, and it never authorizes an appointment.
+
+11
+00:01:30,000 --> 00:01:38,950
+For the total repair cost, the source has no answer. The workflow declines to quote, records a reason, and sends the case for review.
+
+12
+00:01:39,000 --> 00:01:47,950
+The customer cancels with key two. A waiting customer with the right appliance skill and a pre-consented time can take the released slot.
+
+13
+00:01:48,000 --> 00:01:56,950
+Only confirmed appointments enter dispatch. The other reservations remain occupied while staff resolve them. A waiting-list promotion is visible alongside the Hindi confirmation.
+
+14
+00:01:57,000 --> 00:02:05,950
+The reservation and waiting-list promotion share a transaction. A unique slot constraint prevents two visits from being dispatched for the same technician and time.
+
+15
+00:02:06,000 --> 00:02:14,949
+A staff query selects flagged records in the audit collection. The urgent example retains the original customer statement and explains why it must go to a person.
+
+16
+00:02:15,000 --> 00:02:23,949
+When audit storage is unavailable, an outbox preserves the event. Later synchronization uses stable identifiers, so replay does not duplicate the booking.
+
+17
+00:02:24,000 --> 00:02:32,949
+Confirmation is a successful trace. A deliberately invalid visit produces a real failure. A safety handoff is not mislabeled as a technical error.
+
+18
+00:02:33,000 --> 00:02:41,949
+Hosted tracing needs the operator’s own LangSmith key. The sharing command publishes only synthetic examples. No private key belongs in the repository.
+
+19
+00:02:42,000 --> 00:02:50,949
+Inspect the eight observed outcomes and the ten bilingual training examples. The diagram separates implemented behaviour from the proposed booking-platform integration.
+
+20
+00:02:51,000 --> 00:02:59,949
+This prototype makes no real calls. Review the runnable project and its data before relying on it for live scheduling.
