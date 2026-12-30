@@ -1,0 +1,80 @@
+{
+  "run_id": "aefd0543964649c589237586374299f0",
+  "service_date": "2026-12-31",
+  "method": "Keyless reference extractor; real local server processes and CLI. No telephony, external model or hosted traces.",
+  "postgresql_version": "16.2",
+  "mongo_version": "7.0.16",
+  "sql": "SELECT t.tech_id, t.name, s.slot, v.visit_id, v.status\nFROM rd_schedule s JOIN rd_visits v ON (s.run_id=v.run_id AND s.visit_id=v.visit_id)\nJOIN rd_technicians t ON (t.run_id=s.run_id AND t.tech_id=s.tech_id)\nJOIN rd_customers c ON (c.run_id=v.run_id AND c.customer_id=v.customer_id)\nWHERE s.run_id=%s AND NOT c.do_not_call\nAND v.status IN ('confirmed','rescheduled','waitlist_confirmed')\nORDER BY t.tech_id,s.slot",
+  "sql_rows": [
+    {
+      "tech_id": "T1",
+      "name": "Asha",
+      "slot": "16:00",
+      "visit_id": "W01",
+      "status": "waitlist_confirmed"
+    },
+    {
+      "tech_id": "T2",
+      "name": "Kabir",
+      "slot": "11:00",
+      "visit_id": "V06",
+      "status": "confirmed"
+    }
+  ],
+  "sql_table_counts_after_demo": {
+    "rd_customers": 14,
+    "rd_technicians": 3,
+    "rd_visits": 11,
+    "rd_waitlist": 4,
+    "rd_schedule": 10,
+    "rd_call_responses": 10,
+    "rd_audit_outbox": 10
+  },
+  "mongo_query": {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "human_handoff": true
+  },
+  "mongo_results": [
+    {
+      "event_id": "demo-01",
+      "action": "invalid_key",
+      "reason": "Key is outside 1–3. No dispatch or silent cancellation."
+    },
+    {
+      "event_id": "demo-02",
+      "action": "no_answer",
+      "reason": "No answer; retain the reservation without authorizing dispatch."
+    },
+    {
+      "event_id": "demo-03",
+      "action": "absent",
+      "reason": "Latest reply says the customer will not be available; an earlier key is not enough."
+    },
+    {
+      "event_id": "demo-04",
+      "action": "unclear",
+      "reason": "An exact slot, appliance problem or landmark is missing or ambiguous."
+    },
+    {
+      "event_id": "demo-05",
+      "action": "slot_full",
+      "reason": "Requested technician slot is occupied; retain the original reservation."
+    },
+    {
+      "event_id": "demo-06",
+      "action": "urgent",
+      "reason": "Reported safety concern requires human review; do not troubleshoot or dispatch."
+    },
+    {
+      "event_id": "demo-07",
+      "action": "unknown_answer",
+      "reason": "No supported source answers this question; no price or policy invented."
+    },
+    {
+      "event_id": "demo-08",
+      "action": "opt_out",
+      "reason": "Stop future contact. Staff must review the existing appointment separately."
+    }
+  ],
+  "demo_stdout": "V01  invalid_key      Key is outside 1–3. No dispatch or silent cancellation.\nV02  no_answer        No answer; retain the reservation without authorizing dispatch.\nV03  absent           Latest reply says the customer will not be available; an earlier key is not enough.\nV05  unclear          An exact slot, appliance problem or landmark is missing or ambiguous.\nV07  slot_full        Requested technician slot is occupied; retain the original reservation.\nV08  urgent           Reported safety concern requires human review; do not troubleshoot or dispatch.\nV09  unknown_answer   No supported source answers this question; no price or policy invented.\nV10  opt_out          Stop future contact. Staff must review the existing appointment separately.\nV04  cancelled        Customer cancelled; eligible waiting customers considered for the freed slot.\n  Waitlist: {'visit_id': 'W01', 'customer_id': 'C11', 'tech_id': 'T1', 'slot': '16:00', 'reason': 'First eligible preconfirmed waiting customer with matching skill and slot.'}\nV06  confirmed        Customer confirmed complete details and an exact available slot.\nTechnician  Start  Visit  Status\nT1         16:00  W01    waitlist_confirmed\nT2         11:00  V06    confirmed\n8/8 required outcomes matched. Evidence: <output folder>\n"
+}

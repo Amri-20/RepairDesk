@@ -1,0 +1,18 @@
+[
+  {
+    "service_date": "2026-12-31",
+    "tech_id": "T1",
+    "name": "Asha",
+    "slot": "16:00",
+    "visit_id": "W01",
+    "status": "waitlist_confirmed"
+  },
+  {
+    "service_date": "2026-12-31",
+    "tech_id": "T2",
+    "name": "Kabir",
+    "slot": "11:00",
+    "visit_id": "V06",
+    "status": "confirmed"
+  }
+]

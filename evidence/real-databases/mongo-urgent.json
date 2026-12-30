@@ -1,0 +1,41 @@
+{
+  "_id": "aefd0543964649c589237586374299f0:demo-06",
+  "run_id": "aefd0543964649c589237586374299f0",
+  "event_id": "demo-06",
+  "visit_id": "V08",
+  "input": {
+    "visit_id": "V08",
+    "event_id": "demo-06",
+    "key": "1",
+    "reply": "There is a burning smell from the fridge"
+  },
+  "action": "urgent",
+  "reason": "Reported safety concern requires human review; do not troubleshoot or dispatch.",
+  "human_handoff": true,
+  "details": null,
+  "faq": null,
+  "transcript": [
+    {
+      "speaker": "agent",
+      "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "speaker": "customer",
+      "text": "1"
+    },
+    {
+      "speaker": "customer",
+      "text": "There is a burning smell from the fridge"
+    },
+    {
+      "speaker": "agent",
+      "text": "Reported safety concern requires human review; do not troubleshoot or dispatch."
+    }
+  ],
+  "backfill": null,
+  "route": [
+    "calling",
+    "decision",
+    "human_handoff"
+  ]
+}

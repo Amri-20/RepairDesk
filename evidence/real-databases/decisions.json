@@ -1,0 +1,460 @@
+[
+  {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "event_id": "demo-01",
+    "visit_id": "V01",
+    "input": {
+      "visit_id": "V01",
+      "event_id": "demo-01",
+      "key": "7",
+      "reply": ""
+    },
+    "action": "invalid_key",
+    "reason": "Key is outside 1–3. No dispatch or silent cancellation.",
+    "human_handoff": true,
+    "details": null,
+    "faq": null,
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "7"
+      },
+      {
+        "speaker": "agent",
+        "text": "Key is outside 1–3. No dispatch or silent cancellation."
+      }
+    ],
+    "backfill": null,
+    "route": [
+      "calling",
+      "decision",
+      "human_handoff"
+    ]
+  },
+  {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "event_id": "demo-02",
+    "visit_id": "V02",
+    "input": {
+      "visit_id": "V02",
+      "event_id": "demo-02",
+      "key": null,
+      "reply": ""
+    },
+    "action": "no_answer",
+    "reason": "No answer; retain the reservation without authorizing dispatch.",
+    "human_handoff": true,
+    "details": null,
+    "faq": null,
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+      }
+    ],
+    "backfill": null,
+    "route": [
+      "calling",
+      "decision",
+      "human_handoff"
+    ]
+  },
+  {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "event_id": "demo-03",
+    "visit_id": "V03",
+    "input": {
+      "visit_id": "V03",
+      "event_id": "demo-03",
+      "key": "1",
+      "reply": "Actually, I will not be home"
+    },
+    "action": "absent",
+    "reason": "Latest reply says the customer will not be available; an earlier key is not enough.",
+    "human_handoff": true,
+    "details": {
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "availability": "absent",
+      "urgent": false,
+      "opt_out": false,
+      "question": null
+    },
+    "faq": null,
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "1"
+      },
+      {
+        "speaker": "agent",
+        "text": "You chose confirmation. What is the appliance problem, nearby landmark and exact preferred time (09:00, 11:00, 14:00 or 16:00 IST)? Hindi or English is fine."
+      },
+      {
+        "speaker": "customer",
+        "text": "Actually, I will not be home"
+      },
+      {
+        "speaker": "agent",
+        "text": "Latest reply says the customer will not be available; an earlier key is not enough."
+      }
+    ],
+    "backfill": null,
+    "route": [
+      "calling",
+      "details",
+      "decision",
+      "human_handoff"
+    ]
+  },
+  {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "event_id": "demo-04",
+    "visit_id": "V05",
+    "input": {
+      "visit_id": "V05",
+      "event_id": "demo-04",
+      "key": "3",
+      "reply": "Come sometime after lunch, maybe"
+    },
+    "action": "unclear",
+    "reason": "An exact slot, appliance problem or landmark is missing or ambiguous.",
+    "human_handoff": true,
+    "details": {
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "availability": "unclear",
+      "urgent": false,
+      "opt_out": false,
+      "question": null
+    },
+    "faq": null,
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "3"
+      },
+      {
+        "speaker": "agent",
+        "text": "You chose rescheduling. What is the appliance problem, nearby landmark and exact preferred time (09:00, 11:00, 14:00 or 16:00 IST)? Hindi or English is fine."
+      },
+      {
+        "speaker": "customer",
+        "text": "Come sometime after lunch, maybe"
+      },
+      {
+        "speaker": "agent",
+        "text": "An exact slot, appliance problem or landmark is missing or ambiguous."
+      }
+    ],
+    "backfill": null,
+    "route": [
+      "calling",
+      "details",
+      "decision",
+      "human_handoff"
+    ]
+  },
+  {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "event_id": "demo-05",
+    "visit_id": "V07",
+    "input": {
+      "visit_id": "V07",
+      "event_id": "demo-05",
+      "key": "3",
+      "reply": "Fridge leaks; near Lake Gate; 09:00"
+    },
+    "action": "slot_full",
+    "reason": "Requested technician slot is occupied; retain the original reservation.",
+    "human_handoff": true,
+    "details": {
+      "problem": "Fridge leaks",
+      "landmark": "near Lake Gate",
+      "preferred_slot": "09:00",
+      "availability": "available",
+      "urgent": false,
+      "opt_out": false,
+      "question": null
+    },
+    "faq": null,
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "3"
+      },
+      {
+        "speaker": "agent",
+        "text": "You chose rescheduling. What is the appliance problem, nearby landmark and exact preferred time (09:00, 11:00, 14:00 or 16:00 IST)? Hindi or English is fine."
+      },
+      {
+        "speaker": "customer",
+        "text": "Fridge leaks; near Lake Gate; 09:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "Requested technician slot is occupied; retain the original reservation."
+      }
+    ],
+    "backfill": null,
+    "route": [
+      "calling",
+      "details",
+      "decision",
+      "human_handoff"
+    ]
+  },
+  {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "event_id": "demo-06",
+    "visit_id": "V08",
+    "input": {
+      "visit_id": "V08",
+      "event_id": "demo-06",
+      "key": "1",
+      "reply": "There is a burning smell from the fridge"
+    },
+    "action": "urgent",
+    "reason": "Reported safety concern requires human review; do not troubleshoot or dispatch.",
+    "human_handoff": true,
+    "details": null,
+    "faq": null,
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "1"
+      },
+      {
+        "speaker": "customer",
+        "text": "There is a burning smell from the fridge"
+      },
+      {
+        "speaker": "agent",
+        "text": "Reported safety concern requires human review; do not troubleshoot or dispatch."
+      }
+    ],
+    "backfill": null,
+    "route": [
+      "calling",
+      "decision",
+      "human_handoff"
+    ]
+  },
+  {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "event_id": "demo-07",
+    "visit_id": "V09",
+    "input": {
+      "visit_id": "V09",
+      "event_id": "demo-07",
+      "key": "1",
+      "reply": "How much will the repair cost?"
+    },
+    "action": "unknown_answer",
+    "reason": "No supported source answers this question; no price or policy invented.",
+    "human_handoff": true,
+    "details": {
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "availability": "unclear",
+      "urgent": false,
+      "opt_out": false,
+      "question": "How much will the repair cost?"
+    },
+    "faq": {
+      "matched": false,
+      "source": null,
+      "answer": "The mock FAQ and price list do not answer that. A person will check."
+    },
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "1"
+      },
+      {
+        "speaker": "agent",
+        "text": "You chose confirmation. What is the appliance problem, nearby landmark and exact preferred time (09:00, 11:00, 14:00 or 16:00 IST)? Hindi or English is fine."
+      },
+      {
+        "speaker": "customer",
+        "text": "How much will the repair cost?"
+      },
+      {
+        "speaker": "agent",
+        "text": "The mock FAQ and price list do not answer that. A person will check.",
+        "source": null
+      },
+      {
+        "speaker": "agent",
+        "text": "No supported source answers this question; no price or policy invented."
+      }
+    ],
+    "backfill": null,
+    "route": [
+      "calling",
+      "details",
+      "decision",
+      "human_handoff"
+    ]
+  },
+  {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "event_id": "demo-08",
+    "visit_id": "V10",
+    "input": {
+      "visit_id": "V10",
+      "event_id": "demo-08",
+      "key": "1",
+      "reply": "Do not call me again"
+    },
+    "action": "opt_out",
+    "reason": "Stop future contact. Staff must review the existing appointment separately.",
+    "human_handoff": true,
+    "details": null,
+    "faq": null,
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "1"
+      },
+      {
+        "speaker": "customer",
+        "text": "Do not call me again"
+      },
+      {
+        "speaker": "agent",
+        "text": "Stop future contact. Staff must review the existing appointment separately."
+      }
+    ],
+    "backfill": null,
+    "route": [
+      "calling",
+      "decision",
+      "human_handoff"
+    ]
+  },
+  {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "event_id": "demo-09",
+    "visit_id": "V04",
+    "input": {
+      "visit_id": "V04",
+      "event_id": "demo-09",
+      "key": "2",
+      "reply": ""
+    },
+    "action": "cancelled",
+    "reason": "Customer cancelled; eligible waiting customers considered for the freed slot.",
+    "human_handoff": false,
+    "details": null,
+    "faq": null,
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "2"
+      },
+      {
+        "speaker": "agent",
+        "text": "Customer cancelled; eligible waiting customers considered for the freed slot."
+      }
+    ],
+    "backfill": {
+      "visit_id": "W01",
+      "customer_id": "C11",
+      "tech_id": "T1",
+      "slot": "16:00",
+      "reason": "First eligible preconfirmed waiting customer with matching skill and slot."
+    },
+    "route": [
+      "calling",
+      "decision"
+    ]
+  },
+  {
+    "run_id": "aefd0543964649c589237586374299f0",
+    "event_id": "demo-10",
+    "visit_id": "V06",
+    "input": {
+      "visit_id": "V06",
+      "event_id": "demo-10",
+      "key": "1",
+      "reply": "फ्रिज ठंडा नहीं हो रहा; मंदिर के पास; 11:00"
+    },
+    "action": "confirmed",
+    "reason": "Customer confirmed complete details and an exact available slot.",
+    "human_handoff": false,
+    "details": {
+      "problem": "फ्रिज ठंडा नहीं हो रहा",
+      "landmark": "मंदिर के पास",
+      "preferred_slot": "11:00",
+      "availability": "available",
+      "urgent": false,
+      "opt_out": false,
+      "question": null
+    },
+    "faq": null,
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "1"
+      },
+      {
+        "speaker": "agent",
+        "text": "You chose confirmation. What is the appliance problem, nearby landmark and exact preferred time (09:00, 11:00, 14:00 or 16:00 IST)? Hindi or English is fine."
+      },
+      {
+        "speaker": "customer",
+        "text": "फ्रिज ठंडा नहीं हो रहा; मंदिर के पास; 11:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "Customer confirmed complete details and an exact available slot."
+      }
+    ],
+    "backfill": null,
+    "route": [
+      "calling",
+      "details",
+      "decision"
+    ]
+  }
+]

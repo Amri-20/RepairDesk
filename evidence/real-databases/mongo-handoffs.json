@@ -1,0 +1,42 @@
+[
+  {
+    "event_id": "demo-01",
+    "action": "invalid_key",
+    "reason": "Key is outside 1–3. No dispatch or silent cancellation."
+  },
+  {
+    "event_id": "demo-02",
+    "action": "no_answer",
+    "reason": "No answer; retain the reservation without authorizing dispatch."
+  },
+  {
+    "event_id": "demo-03",
+    "action": "absent",
+    "reason": "Latest reply says the customer will not be available; an earlier key is not enough."
+  },
+  {
+    "event_id": "demo-04",
+    "action": "unclear",
+    "reason": "An exact slot, appliance problem or landmark is missing or ambiguous."
+  },
+  {
+    "event_id": "demo-05",
+    "action": "slot_full",
+    "reason": "Requested technician slot is occupied; retain the original reservation."
+  },
+  {
+    "event_id": "demo-06",
+    "action": "urgent",
+    "reason": "Reported safety concern requires human review; do not troubleshoot or dispatch."
+  },
+  {
+    "event_id": "demo-07",
+    "action": "unknown_answer",
+    "reason": "No supported source answers this question; no price or policy invented."
+  },
+  {
+    "event_id": "demo-08",
+    "action": "opt_out",
+    "reason": "Stop future contact. Staff must review the existing appointment separately."
+  }
+]

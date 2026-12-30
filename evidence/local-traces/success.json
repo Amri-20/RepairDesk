@@ -1,0 +1,89 @@
+{
+  "mode": "local callback evidence; not a hosted share URL",
+  "root": {
+    "id": "01a2c6e6-85c5-72ac-9f8a-ce8118b6ab09",
+    "name": "RepairDesk v2 success",
+    "type": "chain",
+    "start_time": "2026-12-30T12:22:06.021228+00:00",
+    "end_time": "2026-12-30T12:22:06.041815+00:00",
+    "error": false,
+    "children": [
+      {
+        "id": "01a2c6e6-85c8-7566-a01b-29ddb621ac42",
+        "name": "calling",
+        "type": "chain",
+        "start_time": "2026-12-30T12:22:06.024282+00:00",
+        "end_time": "2026-12-30T12:22:06.030419+00:00",
+        "error": false,
+        "children": [
+          {
+            "id": "01a2c6e6-85cd-70a0-829d-ac3996511b78",
+            "name": "next_node",
+            "type": "chain",
+            "start_time": "2026-12-30T12:22:06.029577+00:00",
+            "end_time": "2026-12-30T12:22:06.030332+00:00",
+            "error": false,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "01a2c6e6-85cf-71ab-be94-6ecbf1401368",
+        "name": "details",
+        "type": "chain",
+        "start_time": "2026-12-30T12:22:06.031206+00:00",
+        "end_time": "2026-12-30T12:22:06.036372+00:00",
+        "error": false,
+        "children": [
+          {
+            "id": "01a2c6e6-85cf-71ab-be94-6eccff296bd7",
+            "name": "RunnableSequence",
+            "type": "chain",
+            "start_time": "2026-12-30T12:22:06.031479+00:00",
+            "end_time": "2026-12-30T12:22:06.035780+00:00",
+            "error": false,
+            "children": [
+              {
+                "id": "01a2c6e6-85d0-770c-bcbe-1b9d70a13416",
+                "name": "ChatPromptTemplate",
+                "type": "prompt",
+                "start_time": "2026-12-30T12:22:06.032383+00:00",
+                "end_time": "2026-12-30T12:22:06.032773+00:00",
+                "error": false,
+                "children": []
+              },
+              {
+                "id": "01a2c6e6-85d1-73ee-83d2-fb06bc575101",
+                "name": "reference_parser",
+                "type": "chain",
+                "start_time": "2026-12-30T12:22:06.033077+00:00",
+                "end_time": "2026-12-30T12:22:06.035352+00:00",
+                "error": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "01a2c6e6-85d5-72b9-a229-18c6175260c9",
+        "name": "decision",
+        "type": "chain",
+        "start_time": "2026-12-30T12:22:06.037115+00:00",
+        "end_time": "2026-12-30T12:22:06.041586+00:00",
+        "error": false,
+        "children": [
+          {
+            "id": "01a2c6e6-85d9-77a6-be10-fb0083317f8b",
+            "name": "RunnableCallable",
+            "type": "chain",
+            "start_time": "2026-12-30T12:22:06.041409+00:00",
+            "end_time": "2026-12-30T12:22:06.041561+00:00",
+            "error": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

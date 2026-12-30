@@ -1,0 +1,6 @@
+{
+  "run_id": "aefd0543964649c589237586374299f0",
+  "service_date": "2026-12-31",
+  "backend": "postgresql",
+  "extractor": "offline"
+}

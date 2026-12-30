@@ -1,0 +1,22 @@
+{
+  "mode": "local callback evidence; not a hosted share URL",
+  "root": {
+    "id": "01a2c6e6-85da-7323-93dd-e53e81d0a43e",
+    "name": "RepairDesk v2 failed",
+    "type": "chain",
+    "start_time": "2026-12-30T12:22:06.042417+00:00",
+    "end_time": "2026-12-30T12:22:06.046246+00:00",
+    "error": true,
+    "children": [
+      {
+        "id": "01a2c6e6-85db-7577-a59e-c005f9d2d276",
+        "name": "calling",
+        "type": "chain",
+        "start_time": "2026-12-30T12:22:06.043249+00:00",
+        "end_time": "2026-12-30T12:22:06.044642+00:00",
+        "error": true,
+        "children": []
+      }
+    ]
+  }
+}

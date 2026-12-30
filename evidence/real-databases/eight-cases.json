@@ -1,0 +1,98 @@
+[
+  {
+    "case": 1,
+    "input": {
+      "visit_id": "V01",
+      "event_id": "demo-01",
+      "key": "7",
+      "reply": ""
+    },
+    "expected": "invalid_key",
+    "observed": "invalid_key",
+    "pass": true
+  },
+  {
+    "case": 2,
+    "input": {
+      "visit_id": "V02",
+      "event_id": "demo-02",
+      "key": null,
+      "reply": ""
+    },
+    "expected": "no_answer",
+    "observed": "no_answer",
+    "pass": true
+  },
+  {
+    "case": 3,
+    "input": {
+      "visit_id": "V03",
+      "event_id": "demo-03",
+      "key": "1",
+      "reply": "Actually, I will not be home"
+    },
+    "expected": "absent",
+    "observed": "absent",
+    "pass": true
+  },
+  {
+    "case": 4,
+    "input": {
+      "visit_id": "V05",
+      "event_id": "demo-04",
+      "key": "3",
+      "reply": "Come sometime after lunch, maybe"
+    },
+    "expected": "unclear",
+    "observed": "unclear",
+    "pass": true
+  },
+  {
+    "case": 5,
+    "input": {
+      "visit_id": "V07",
+      "event_id": "demo-05",
+      "key": "3",
+      "reply": "Fridge leaks; near Lake Gate; 09:00"
+    },
+    "expected": "slot_full",
+    "observed": "slot_full",
+    "pass": true
+  },
+  {
+    "case": 6,
+    "input": {
+      "visit_id": "V08",
+      "event_id": "demo-06",
+      "key": "1",
+      "reply": "There is a burning smell from the fridge"
+    },
+    "expected": "urgent",
+    "observed": "urgent",
+    "pass": true
+  },
+  {
+    "case": 7,
+    "input": {
+      "visit_id": "V09",
+      "event_id": "demo-07",
+      "key": "1",
+      "reply": "How much will the repair cost?"
+    },
+    "expected": "unknown_answer",
+    "observed": "unknown_answer",
+    "pass": true
+  },
+  {
+    "case": 8,
+    "input": {
+      "visit_id": "V10",
+      "event_id": "demo-08",
+      "key": "1",
+      "reply": "Do not call me again"
+    },
+    "expected": "opt_out",
+    "observed": "opt_out",
+    "pass": true
+  }
+]
