@@ -1,0 +1,42 @@
+[
+  {
+    "id": "price.inspection",
+    "aliases": [
+      "What is the inspection fee",
+      "How much is the inspection fee",
+      "Inspection fee",
+      "जांच शुल्क कितना है",
+      "जाँच शुल्क कितना है",
+      "How much is an inspection"
+    ],
+    "answer": "The mock inspection fee is ₹249. Parts and repair totals are not included."
+  },
+  {
+    "id": "faq.slots",
+    "aliases": [
+      "What time slots are available",
+      "What are the appointment slots",
+      "What are the visit times",
+      "कौन से समय उपलब्ध हैं"
+    ],
+    "answer": "The mock service offers 09:00, 11:00, 14:00 and 16:00 IST, subject to technician availability."
+  },
+  {
+    "id": "faq.cancel",
+    "aliases": [
+      "How do I cancel",
+      "How can I cancel my visit",
+      "मेरा अपॉइंटमेंट कैसे रद्द करूँ"
+    ],
+    "answer": "Press 2 on the confirmation menu to cancel the reserved visit."
+  },
+  {
+    "id": "price.reschedule",
+    "aliases": [
+      "What is the rescheduling fee",
+      "Is rescheduling free",
+      "समय बदलने का शुल्क कितना है"
+    ],
+    "answer": "In this mock price list, changing a visit slot is free. The replacement slot must be available."
+  }
+]
