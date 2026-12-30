@@ -1,0 +1,10 @@
+{"language":"en","input":"Washer leaks; near Lake Gate; 09:00","output":{"problem":"Washer leaks","landmark":"near Lake Gate","preferred_slot":"09:00","availability":"available","urgent":false,"opt_out":false,"question":null}}
+{"language":"en","input":"AC noisy; beside Main Gate; 2 pm","output":{"problem":"AC noisy","landmark":"beside Main Gate","preferred_slot":"14:00","availability":"available","urgent":false,"opt_out":false,"question":null}}
+{"language":"en","input":"Actually I will not be home","output":{"problem":null,"landmark":null,"preferred_slot":null,"availability":"absent","urgent":false,"opt_out":false,"question":null}}
+{"language":"en","input":"How much will the repair cost?","output":{"problem":null,"landmark":null,"preferred_slot":null,"availability":"unclear","urgent":false,"opt_out":false,"question":"How much will the repair cost?"}}
+{"language":"en","input":"Do not call me again","output":{"problem":null,"landmark":null,"preferred_slot":null,"availability":"unclear","urgent":false,"opt_out":true,"question":null}}
+{"language":"hi","input":"फ्रिज ठंडा नहीं हो रहा; मंदिर के पास; 11:00","output":{"problem":"फ्रिज ठंडा नहीं हो रहा","landmark":"मंदिर के पास","preferred_slot":"11:00","availability":"available","urgent":false,"opt_out":false,"question":null}}
+{"language":"hi","input":"एसी में आवाज़ है; बैंक के सामने; 16:00","output":{"problem":"एसी में आवाज़ है","landmark":"बैंक के सामने","preferred_slot":"16:00","availability":"available","urgent":false,"opt_out":false,"question":null}}
+{"language":"hi","input":"मशीन से जलने की गंध है","output":{"problem":"मशीन से जलने की गंध है","landmark":null,"preferred_slot":null,"availability":"unclear","urgent":true,"opt_out":false,"question":null}}
+{"language":"hi","input":"मैं घर पर नहीं हूँ","output":{"problem":null,"landmark":null,"preferred_slot":null,"availability":"absent","urgent":false,"opt_out":false,"question":null}}
+{"language":"hi","input":"शायद दोपहर के बाद","output":{"problem":null,"landmark":null,"preferred_slot":null,"availability":"unclear","urgent":false,"opt_out":false,"question":null}}
